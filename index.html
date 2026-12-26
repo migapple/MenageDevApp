@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ménage Dev</title>
+<meta name="description" content="App Mac gratuite qui récupère la place prise par Xcode, les simulateurs et les node_modules.">
+<link rel="icon" href="icone.png">
+<style>
+:root{--fond:#eef2f5;--carte:#fff;--encre:#14212c;--doux:#546674;--trait:#cfd9e0;--bleu:#1762d1;--surbleu:#fff;--a:#1762d1;--b:#e8a800;--c:#2b9a72}
+@media (prefers-color-scheme:dark){:root{--fond:#111a22;--carte:#1a2630;--encre:#eaf0f4;--doux:#a0b0bc;--trait:#31424f;--bleu:#79adff;--surbleu:#0c1a2b;--a:#5b98f5;--b:#f0b92b;--c:#4dbb92}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.page{max-width:920px;margin:auto;padding:20px 20px 56px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:56px}
+header img{width:44px;height:44px;border-radius:10px}
+header b{font-size:19px;margin-right:auto}
+button{font:inherit;color:inherit;background:var(--carte);border:1px solid var(--trait);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+h1{font-size:clamp(34px,6.4vw,60px);line-height:1.06;letter-spacing:-.03em;margin:0 0 18px;max-width:15ch;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.015em;margin:64px 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+.intro{font-size:20px;color:var(--doux)}
+.appel{display:inline-block;margin:14px 0 8px;background:var(--bleu);color:var(--surbleu);text-decoration:none;font-weight:600;padding:14px 24px;border-radius:10px}
+.note,figcaption{color:var(--doux);font-size:15px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.disque{margin:48px 0 0}
+.barre{display:flex;gap:3px;height:64px;border-radius:12px;overflow:hidden}
+.barre i:nth-child(1){flex:61.69;background:var(--a)}.barre i:nth-child(2){flex:12.83;background:var(--b)}.barre i:nth-child(3){flex:3.78;background:var(--c)}
+.legende{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;padding:0;margin:14px 0 8px}
+.legende li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;background:var(--t)}
+.capture{margin:56px 0 0}.capture img{width:100%;height:auto;border-radius:12px;display:block}
+dl{margin:0;border-top:1px solid var(--trait)}
+dl div{display:grid;grid-template-columns:210px 1fr;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--trait)}
+dt{font-weight:600}dd{margin:0}
+ul.simple{padding-left:20px;max-width:62ch}ul.simple li{margin-bottom:8px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--trait);color:var(--doux);font-size:15px}
+footer a{color:var(--bleu)}
+html[lang=fr] [data-l=en],html[lang=en] [data-l=fr]{display:none}
+@media(max-width:620px){header{margin-bottom:36px}dl div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <img src="icone.png" alt="" onerror="this.remove()">
+  <b><span data-l="fr">Ménage Dev</span><span data-l="en">Dev Cleanup</span></b>
+  <button id="langue" type="button"></button>
+</header>
+
+<main>
+<div data-l="fr">
+  <h1>Xcode prend toute la place sur votre Mac ?</h1>
+  <p class="intro">Ménage Dev montre ce que Xcode, les simulateurs et vos projets Capacitor laissent derrière eux. Vous cochez, vous récupérez la place.</p>
+  <a class="appel" href="MenageDev.zip">Télécharger pour Mac</a>
+  <p class="note">Gratuit. Pour macOS 14 ou plus récent, avec Xcode installé.</p>
+</div>
+<div data-l="en">
+  <h1>Is Xcode filling up your Mac?</h1>
+  <p class="intro">Dev Cleanup shows what Xcode, the simulators and your Capacitor projects leave behind. Tick what you don't need and get the space back.</p>
+  <a class="appel" href="MenageDev.zip">Download for Mac</a>
+  <p class="note">Free. For macOS 14 or later, with Xcode installed.</p>
+</div>
+
+<figure class="disque">
+  <div class="barre" aria-hidden="true"><i></i><i></i><i></i></div>
+  <ul class="legende" data-l="fr">
+    <li style="--t:var(--a)">Symboles d'appareils : 61,7 Go</li>
+    <li style="--t:var(--b)">Deux vieux simulateurs : 12,8 Go</li>
+    <li style="--t:var(--c)">DerivedData : 3,8 Go</li>
+  </ul>
+  <ul class="legende" data-l="en">
+    <li style="--t:var(--a)">Device symbols: 61.7 GB</li>
+    <li style="--t:var(--b)">Two old simulators: 12.8 GB</li>
+    <li style="--t:var(--c)">DerivedData: 3.8 GB</li>
+  </ul>
+  <figcaption data-l="fr">78 Go nettoyés en une soirée sur le Mac du développeur. Votre résultat dépendra de vos projets.</figcaption>
+  <figcaption data-l="en">78 GB cleaned in one evening on the developer's own Mac. Your result depends on your projects.</figcaption>
+</figure>
+
+<figure class="capture" data-l="fr"><img src="capture-fr.png" alt="Fenêtre de Ménage Dev avec les cinq sections et leur taille" onerror="this.parentNode.remove()"></figure>
+<figure class="capture" data-l="en"><img src="capture-en.png" alt="Dev Cleanup window with the five sections and their sizes" onerror="this.parentNode.remove()"></figure>
+
+<section data-l="fr">
+  <h2>Ce que vous pouvez nettoyer</h2>
+  <dl>
+    <div><dt>DerivedData</dt><dd>Les fichiers de compilation. Xcode les recrée tout seul.</dd></div>
+    <div><dt>node_modules</dt><dd>Les outils npm copiés dans chaque projet Capacitor. L'app repère les projets inactifs depuis trois mois.</dd></div>
+    <div><dt>Appareils</dt><dd>Les symboles de chaque version d'iOS ou de watchOS déjà branchée. La plus récente est signalée, pour la garder.</dd></div>
+    <div><dt>Simulateurs</dt><dd>Les appareils virtuels et les versions système dont vous ne vous servez plus.</dd></div>
+    <div><dt>Archives</dt><dd>À trier à la main : gardez celles de vos versions en ligne.</dd></div>
+  </dl>
+  <h2>Rien ne part sans votre accord</h2>
+  <ul class="simple">
+    <li>Rien n'est coché d'avance, et chaque nettoyage demande une confirmation.</li>
+    <li>Les dossiers vont à la Corbeille. La place est libérée quand vous la videz.</li>
+    <li>Les simulateurs et les versions système sont supprimés définitivement. Ils se retéléchargent depuis Xcode, mais leurs données de test sont perdues.</li>
+    <li>L'app ne collecte et n'envoie aucune donnée.</li>
+  </ul>
+  <h2>Installer</h2>
+  <p>Ouvrez le fichier téléchargé, glissez l'app dans le dossier Applications, puis lancez-la. Pour les node_modules, indiquez le dossier qui contient vos projets.</p>
+</section>
+
+<section data-l="en">
+  <h2>What you can clean</h2>
+  <dl>
+    <div><dt>DerivedData</dt><dd>Build files. Xcode recreates them by itself.</dd></div>
+    <div><dt>node_modules</dt><dd>npm tools copied into each Capacitor project. The app finds projects inactive for three months.</dd></div>
+    <div><dt>Devices</dt><dd>Symbols for every iOS or watchOS version you have connected. The latest one is marked, so you can keep it.</dd></div>
+    <div><dt>Simulators</dt><dd>Virtual devices and system versions you no longer use.</dd></div>
+    <div><dt>Archives</dt><dd>Sort these by hand: keep those of your versions still online.</dd></div>
+  </dl>
+  <h2>Nothing goes without your approval</h2>
+  <ul class="simple">
+    <li>Nothing is ticked in advance, and every cleanup asks for confirmation.</li>
+    <li>Folders go to the Trash. The space is freed when you empty it.</li>
+    <li>Simulators and system versions are deleted permanently. You can download them again from Xcode, but their test data is lost.</li>
+    <li>The app collects and sends no data.</li>
+  </ul>
+  <h2>Install</h2>
+  <p>Open the downloaded file, drag the app to your Applications folder, then launch it. For node_modules, choose the folder that contains your projects.</p>
+</section>
+</main>
+
+<footer>
+  <p>Michel Garlandat, Paris. <a href="https://migapple.github.io"><span data-l="fr">Voir mes autres apps</span><span data-l="en">See my other apps</span></a></p>
+  <p data-l="fr">Xcode, iOS, watchOS et Mac sont des marques d'Apple Inc. Cette app n'est pas affiliée à Apple.</p>
+  <p data-l="en">Xcode, iOS, watchOS and Mac are trademarks of Apple Inc. This app is not affiliated with Apple.</p>
+</footer>
+</div>
+<script>
+const h=document.documentElement,b=document.getElementById('langue');
+function mettre(l){h.lang=l;b.textContent=l==='fr'?'🇬🇧 English':'🇫🇷 Français';document.title=l==='fr'?'Ménage Dev':'Dev Cleanup'}
+let l=(navigator.language||'fr').startsWith('fr')?'fr':'en';
+try{l=localStorage.getItem('langue')||l}catch(e){}
+mettre(l);
+b.onclick=()=>{const n=h.lang==='fr'?'en':'fr';mettre(n);try{localStorage.setItem('langue',n)}catch(e){}};
+</script>
+</body>
+</html>
