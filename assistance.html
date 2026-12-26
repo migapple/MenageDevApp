@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ménage Dev, assistance</title>
+<link rel="icon" href="icone.png">
+<style>
+:root{--fond:#eef2f5;--carte:#fff;--encre:#14212c;--doux:#546674;--trait:#cfd9e0;--bleu:#1762d1;--surbleu:#fff;--a:#1762d1;--b:#e8a800;--c:#2b9a72}
+@media (prefers-color-scheme:dark){:root{--fond:#111a22;--carte:#1a2630;--encre:#eaf0f4;--doux:#a0b0bc;--trait:#31424f;--bleu:#79adff;--surbleu:#0c1a2b;--a:#5b98f5;--b:#f0b92b;--c:#4dbb92}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.page{max-width:920px;margin:auto;padding:20px 20px 56px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:56px}
+header img{width:44px;height:44px;border-radius:10px}
+header b{font-size:19px;margin-right:auto}
+button{font:inherit;color:inherit;background:var(--carte);border:1px solid var(--trait);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+h1{font-size:clamp(34px,6.4vw,60px);line-height:1.06;letter-spacing:-.03em;margin:0 0 18px;max-width:15ch;text-wrap:balance}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.015em;margin:64px 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+.intro{font-size:20px;color:var(--doux)}
+.appel{display:inline-block;margin:14px 0 8px;background:var(--bleu);color:var(--surbleu);text-decoration:none;font-weight:600;padding:14px 24px;border-radius:10px}
+.note,figcaption{color:var(--doux);font-size:15px}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.disque{margin:48px 0 0}
+.barre{display:flex;gap:3px;height:64px;border-radius:12px;overflow:hidden}
+.barre i:nth-child(1){flex:61.69;background:var(--a)}.barre i:nth-child(2){flex:12.83;background:var(--b)}.barre i:nth-child(3){flex:3.78;background:var(--c)}
+.legende{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;padding:0;margin:14px 0 8px}
+.legende li::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;background:var(--t)}
+.capture{margin:56px 0 0}.capture img{width:100%;height:auto;border-radius:12px;display:block}
+dl{margin:0;border-top:1px solid var(--trait)}
+dl div{display:grid;grid-template-columns:210px 1fr;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--trait)}
+dt{font-weight:600}dd{margin:0}
+ul.simple{padding-left:20px;max-width:62ch}ul.simple li{margin-bottom:8px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--trait);color:var(--doux);font-size:15px}
+footer a{color:var(--bleu)}
+html[lang=fr] [data-l=en],html[lang=en] [data-l=fr]{display:none}
+@media(max-width:620px){header{margin-bottom:36px}dl div{grid-template-columns:1fr}}
+main a{color:var(--bleu)}main h1{font-size:clamp(32px,5vw,46px)}</style>
+</head>
+<body><div class="page">
+<header><img src="icone.png" alt="" onerror="this.remove()"><b><span data-l="fr">Ménage Dev</span><span data-l="en">Dev Cleanup</span></b><button id="langue" type="button"></button></header>
+<main><div data-l="fr"><h1>Assistance et confidentialité</h1>
+<p class="intro">Une question, un problème ou une idée ? Écrivez à <a href="mailto:contact.garlandat@icloud.com">contact.garlandat@icloud.com</a>.</p>
+<h2>Questions fréquentes</h2>
+<dl>
+<div><dt>Pourquoi autoriser le dossier Developer ?</dt><dd>C'est là que Xcode range ses fichiers. macOS ne laisse l'app le lire que si vous le choisissez vous-même.</dd></div>
+<div><dt>Une liste est vide</dt><dd>Vérifiez que vous avez choisi le dossier Developer, dans la Bibliothèque de votre dossier personnel, et non un de ses sous-dossiers. Cliquez ensuite sur la flèche ronde.</dd></div>
+<div><dt>La place n'est pas libérée</dt><dd>Les dossiers sont dans la Corbeille. Videz-la pour récupérer la place.</dd></div>
+<div><dt>J'ai jeté un dossier par erreur</dt><dd>Tant que la Corbeille n'est pas vidée, ouvrez-la, faites un clic droit sur le dossier, puis choisissez Remettre.</dd></div>
+<div><dt>Un projet Capacitor ne compile plus</dt><dd>Lancez « npm install » dans le dossier du projet, puis « npx cap sync ios ».</dd></div>
+<div><dt>Xcode copie des symboles au branchement</dt><dd>C'est normal après avoir nettoyé la section Appareils. Laissez l'appareil branché jusqu'à la fin.</dd></div>
+</dl>
+<h2>Confidentialité</h2>
+<p>Ménage Dev ne collecte aucune donnée et n'en envoie aucune. L'app ne se connecte pas à Internet et ne contient ni publicité ni outil de suivi.</p>
+<p>Elle ne lit que les dossiers que vous choisissez. Vos réglages, l'autorisation d'accès à ces dossiers et le compteur de nettoyage restent sur votre Mac.</p>
+<p class="note">Mis à jour le 24 décembre 2026.</p></div><div data-l="en"><h1>Support and privacy</h1>
+<p class="intro">A question, a problem or an idea? Write to <a href="mailto:contact.garlandat@icloud.com">contact.garlandat@icloud.com</a>.</p>
+<h2>Frequently asked questions</h2>
+<dl>
+<div><dt>Why allow the Developer folder?</dt><dd>This is where Xcode stores its files. macOS only lets the app read it if you choose it yourself.</dd></div>
+<div><dt>A list is empty</dt><dd>Check that you chose the Developer folder, inside the Library of your home folder, and not one of its subfolders. Then click the round arrow.</dd></div>
+<div><dt>The space is not freed</dt><dd>The folders are in the Trash. Empty it to get the space back.</dd></div>
+<div><dt>I removed a folder by mistake</dt><dd>As long as the Trash has not been emptied, open it, right-click the folder and choose Put Back.</dd></div>
+<div><dt>A Capacitor project no longer builds</dt><dd>Run "npm install" in the project folder, then "npx cap sync ios".</dd></div>
+<div><dt>Xcode copies symbols when I connect a device</dt><dd>This is normal after cleaning the Devices section. Leave the device connected until it finishes.</dd></div>
+</dl>
+<h2>Privacy</h2>
+<p>Dev Cleanup collects no data and sends none. The app does not connect to the Internet and contains no ads or tracking tools.</p>
+<p>It only reads the folders you choose. Your settings, the permission to access those folders and the cleanup counter stay on your Mac.</p>
+<p class="note">Updated December 24, 2026.</p></div></main>
+<footer><p>Michel Garlandat, Paris.</p></footer>
+</div>
+<script>
+const h=document.documentElement,b=document.getElementById('langue');
+function mettre(l){h.lang=l;b.textContent=l==='fr'?'🇬🇧 English':'🇫🇷 Français';document.title=l==='fr'?'Ménage Dev, assistance':'Dev Cleanup support'}
+let l=(navigator.language||'fr').startsWith('fr')?'fr':'en';
+try{l=localStorage.getItem('langue')||l}catch(e){}
+mettre(l);
+b.onclick=()=>{const n=h.lang==='fr'?'en':'fr';mettre(n);try{localStorage.setItem('langue',n)}catch(e){}};
+</script>
+</body></html>
